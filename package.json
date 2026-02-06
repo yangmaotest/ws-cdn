@@ -1,0 +1,16 @@
+{
+  "name": "ws-cdn",
+  "version": "1.0.0",
+  "description": "Node.js VLESS-over-WebSocket proxy server",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
